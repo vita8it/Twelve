@@ -1,0 +1,10 @@
+{
+    "Name": "Twelve",
+    "Version": "0.0.1",
+    "Main": "./Source/main.luau",
+    "Repository": "https://github.com/vita8it/Twelve",
+    "Discord": "https://discord.gg/uqrHXFbUBN",
+    "Author": "vita8it",
+    "Description": "Packages for Twelve, a scripts for Roblox exploiting.",
+    "License": "MIT"
+}
